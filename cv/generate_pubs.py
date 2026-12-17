@@ -38,7 +38,7 @@ def render_pub(pub, label):
     second = set(pub.get("dagger", []))
     authors = []
     for i, name in enumerate(pub["authors"]):
-        mark = r"\contribmark{\textasteriskcentered}" if i in equal else r"\contribmark{\textdagger}" if i in second else ""
+        mark = r"\contribmark{\textasteriskcentered}" if i in equal else r"\contribmark{\S}" if i in second else ""
         author = escape(name) + mark
         if name == ME:
             author = rf"\textbf{{{author}}}"
